@@ -1,11 +1,11 @@
-# Claude-Codex-Handoff: LLM-Ready Repository
+# MetasploitMCP: LLM-Ready Repository
 
 ## Environment Detection
 
-This repository works in three contexts. Claude Code automatically detects which one based on the hostname and environment.
+This repository works in three contexts. Run `hostname` to tell which one you are in.
 
 ### Cloud Sessions
-- Hostname: contains "claude" or is unknown
+- Hostname: anything that matches neither machine below (the cloud container reports `vm`)
 - Bash tool: unrestricted
 - Network: proxy to allowed hosts
 - **Rules:** Keep work local unless explicitly confirmed
@@ -28,6 +28,6 @@ This repository works in three contexts. Claude Code automatically detects which
 - No comments unless "why" is non-obvious
 - Setup guides: dense, opinionated, copy-paste-ready, assume expertise
 
-## This Session's Custom Skills
+## Custom Skills
 
-Custom skills live in `.claude/skills/`. They load automatically on session start. See `docs/superpowers/IMPLEMENTATION-GUIDE.md` for the structure.
+Custom skills live in `.claude/skills/`. They load automatically on session start. The `lm-ready-template` skill describes the structure.

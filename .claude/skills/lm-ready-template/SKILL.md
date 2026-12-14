@@ -15,7 +15,7 @@ This skill documents how to replicate the claude-codex-handoff setup.
 
 **Layer 2: .claude/ folder**
 - CLAUDE.md (Claude Code specific)
-- settings.json (permissions, skill paths)
+- settings.json (permissions)
 
 **Layer 3: .claude/skills/**
 - Each skill is a folder with SKILL.md
@@ -29,4 +29,4 @@ This skill documents how to replicate the claude-codex-handoff setup.
 4. Commit and register repo
 5. Verify in Claude Code session (system-reminder shows CLAUDE.md loaded)
 
-See `docs/superpowers/IMPLEMENTATION-GUIDE.md` for exact copy-paste examples.
+For copy-paste examples, use this repository's own `CLAUDE.md`, `.claude/CLAUDE.md`, `.claude/settings.json` and `.claude/skills/`.
