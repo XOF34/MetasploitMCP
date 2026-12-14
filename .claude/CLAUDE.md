@@ -20,4 +20,4 @@ This `.claude/CLAUDE.md` applies ONLY within Claude Code sessions on this repo. 
 
 ## MCP Servers
 
-- **metasploit-mcp**: Configured for Kelly (Kali VM). In cloud sessions, it displays a setup message. See `kelly/metasploit-mcp-setup.md` for full installation.
+- **metasploit-mcp**: Set up on the Kali VM, not in this repository (there is no `.mcp.json`). To install and run the server, see the Installation and Usage sections of `README.md`.
