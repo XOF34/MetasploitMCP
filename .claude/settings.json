@@ -1,19 +1,17 @@
 {
   "permissions": {
-    "default_mode": "default",
-    "allow_tools": [
-      "git",
-      "bash",
-      "read",
-      "edit",
-      "write",
-      "glob",
-      "grep"
-    ]
-  },
-  "skills": {
-    "search_paths": [
-      ".claude/skills"
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git branch --show-current)",
+      "Bash(git branch --list *)",
+      "Bash(git add *)",
+      "Bash(git commit -m *)",
+      "Bash(python3 -m pytest *)",
+      "Bash(python -m pytest *)"
     ]
   }
 }
